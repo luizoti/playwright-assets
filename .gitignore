@@ -1,0 +1,46 @@
+# Secrets / environment
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+*.secret
+*.token
+secrets/
+token
+token.*
+credentials/
+.aws/
+.gcloud/
+.npmrc
+*.kubeconfig
+id_rsa
+id_ed25519
+
+# Playwright caches; cache proprio nao versionado
+PLAYWRIGHT_ASSETS_HOME/
+.playwright-assets-home/
+.playwright-assets/
+ms-playwright/
+ms-playwright-go/
+.playwright/
+.cache/
+cache/
+
+# Build outputs
+bin/
+dist/
+out/
+coverage/
+node_modules/
+*.log
+
+# Temporary archives and extraction dirs
+*.tmp
+*.bak
+*.orig
+.DS_Store

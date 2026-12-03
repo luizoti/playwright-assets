@@ -1,0 +1,145 @@
+{
+  "name": "playwright-assets",
+  "version": "1.61.1",
+  "playwrightGo": {
+    "module": "github.com/mxschmitt/playwright-go",
+    "version": "v0.6100.0",
+    "provider": "mxschmitt",
+    "goSumPinned": true,
+    "goModVerify": true,
+    "cgoEnabled": false
+  },
+  "playwright": "1.61.1",
+  "playwrightCore": "1.61.1",
+  "node": {
+    "version": "24.18.0",
+    "source": "pinned by playwright-go v0.6100.0",
+    "mirrorEnv": "NODE_MIRROR",
+    "defaultMirror": "https://nodejs.org/dist",
+    "linuxAmd64": "node-v24.18.0-linux-x64.tar.gz",
+    "linuxArm64": "node-v24.18.0-linux-arm64.tar.gz",
+    "windowsX64": "node-v24.18.0-win-x64.zip",
+    "binary": {
+      "linux": "node",
+      "windows": "node.exe"
+    }
+  },
+  "npm": {
+    "registryEnv": "PLAYWRIGHT_GO_NPM_REGISTRY",
+    "defaultRegistry": "https://registry.npmjs.org",
+    "artifact": "playwright-core-1.61.1.tgz",
+    "urlTemplate": "{PLAYWRIGHT_GO_NPM_REGISTRY}/playwright-core/-/playwright-core-1.61.1.tgz"
+  },
+  "browser": "chromium",
+  "chromium": {
+    "revision": "1228",
+    "name": "chromium-1228",
+    "version": "149.0.7827.55",
+    "title": "Chrome for Testing",
+    "headlessShell": "chromium-headless-shell",
+    "headlessShellName": "chromium_headless_shell-1228",
+    "headlessShellRevision": "1228"
+  },
+  "chromiumHeadlessShell": {
+    "name": "chromium_headless_shell-1228",
+    "revision": "1228",
+    "version": "149.0.7827.55",
+    "title": "Chrome Headless Shell"
+  },
+  "ffmpeg": {
+    "name": "ffmpeg-1011",
+    "revision": "1011"
+  },
+  "playwrightDownloadHostEnv": "PLAYWRIGHT_DOWNLOAD_HOST",
+  "defaultPlaywrightCdn": "https://cdn.playwright.dev",
+  "artifacts": {
+    "driver": {
+      "key": "artifacts/playwright-core-1.61.1.tgz",
+      "name": "playwright-core-1.61.1.tgz"
+    },
+    "node": {
+      "linuxAmd64": "artifacts/node/node-v24.18.0-linux-x64.tar.gz",
+      "linuxArm64": "artifacts/node/node-v24.18.0-linux-arm64.tar.gz",
+      "windowsX64": "artifacts/node/node-v24.18.0-win-x64.zip"
+    },
+    "chromiumLinux64": "artifacts/browsers/chromium-1228/linux64/chrome-linux64.zip",
+    "chromiumWindowsX64": "artifacts/browsers/chromium-1228/win64/chrome-win64.zip",
+    "chromiumHeadlessShellLinux64": "artifacts/browsers/chromium_headless_shell-1228/linux64/chrome-headless-shell-linux64.zip",
+    "chromiumHeadlessShellWindowsX64": "artifacts/browsers/chromium_headless_shell-1228/win64/chrome-headless-shell-win64.zip",
+    "ffmpegLinux": "artifacts/browsers/ffmpeg-1011/ffmpeg-linux.zip",
+    "ffmpegWindowsX64": "artifacts/browsers/ffmpeg-1011/ffmpeg-win64.zip"
+  },
+  "sourceUrls": {
+    "playwrightCore": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.61.1.tgz",
+    "node": "https://nodejs.org/dist/v24.18.0/",
+    "chromiumLinux64": "https://cdn.playwright.dev/builds/cft/149.0.7827.55/linux64/chrome-linux64.zip",
+    "chromiumWindowsX64": "https://cdn.playwright.dev/builds/cft/149.0.7827.55/win64/chrome-win64.zip",
+    "chromiumHeadlessShellLinux64": "https://cdn.playwright.dev/builds/cft/149.0.7827.55/linux64/chrome-headless-shell-linux64.zip",
+    "chromiumHeadlessShellWindowsX64": "https://cdn.playwright.dev/builds/cft/149.0.7827.55/win64/chrome-headless-shell-win64.zip",
+    "ffmpegLinux": "https://cdn.playwright.dev/dbazure/download/playwright/builds/ffmpeg/1011/ffmpeg-linux.zip",
+    "ffmpegWindowsX64": "https://cdn.playwright.dev/dbazure/download/playwright/builds/ffmpeg/1011/ffmpeg-win64.zip"
+  },
+  "platforms": {
+    "fullProvision": ["linux-x64", "windows-x64"],
+    "scriptOs": ["linux", "macOS", "windows"],
+    "playwrightGo": ["win32_x64", "linux", "linux-arm64", "mac", "mac-arm64"],
+    "browserArtifacts": ["linux64", "win64"]
+  },
+  "cache": {
+    "rootEnv": "PLAYWRIGHT_ASSETS_HOME",
+    "driver": "ms-playwright-go/1.61.1",
+    "browsers": "ms-playwright",
+    "links": "ms-playwright/.links",
+    "versioned": false,
+    "systemBrowser": false,
+    "userDataDir": "temporary",
+    "executablePath": "own cache"
+  },
+  "offline": {
+    "provisionEnv": "PLAYWRIGHT_ASSETS_PROVISION",
+    "offValue": "off",
+    "requiresCompleteCache": true
+  },
+  "mirrors": {
+    "npmRegistryEnv": "PLAYWRIGHT_GO_NPM_REGISTRY",
+    "npmRegistryAliases": [],
+    "nodeMirrorEnv": "NODE_MIRROR",
+    "nodeMirrorAliases": [],
+    "browserMirrorEnv": "PLAYWRIGHT_DOWNLOAD_HOST",
+    "browserMirrorAliases": [],
+    "httpsOnly": true,
+    "tokenInUrl": false,
+    "tokenInLogs": false
+  },
+  "playwrightEnv": {
+    "PLAYWRIGHT_CLI_PATH": "",
+    "PLAYWRIGHT_NODEJS_PATH": "",
+    "PLAYWRIGHT_DRIVER_PATH": "",
+    "PLAYWRIGHT_BROWSERS_PATH": ""
+  },
+  "checksums": {
+    "file": "SHA256SUMS",
+    "algorithm": "SHA-256",
+    "realOnly": true,
+    "signatureFile": "SHA256SUMS.sig",
+    "signatureOptional": true
+  },
+  "security": {
+    "noSecrets": true,
+    "noLatest": true,
+    "noAutoUpgrade": true,
+    "noSystemBrowser": true,
+    "noChannelChromeOrChromium": true,
+    "noChromedriver": true,
+    "noQt": true,
+    "noSelenium": true,
+    "noUndetectedChromedriver": true,
+    "noBypass": true,
+    "noRandomUserAgent": true,
+    "noSpoofing": true,
+    "xSecurityProbeIsHeaderNotSecret": true,
+    "antiPathTraversal": true,
+    "cleanup": true,
+    "https": true
+  }
+}
